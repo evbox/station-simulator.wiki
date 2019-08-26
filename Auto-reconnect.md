@@ -1,1 +1,1 @@
-Auto-reconnect
+Station simulator supports reconnection logic. In case of connection loss, the simulator will try to reconnect, once every 5 seconds, indefinitely.
