@@ -23,3 +23,31 @@ stations:
       consumptionWattHour: 150
       
 ```
+
+### Secure connection
+
+You can use secure web-sockets to connect to CSMS. Basic authentication password must provided in HEX format. Sample:
+
+```bash
+./gradlew run -Parguments="wss://${ocpp_endpoint_url} --configuration {configuration_body}"
+```
+
+**Configuration file sample**
+```YAML
+stations:
+  - id: EVB-P17390866
+    basicAuthPassword: 0123ab
+    evse:
+      count: 1
+      connectors: 1
+  - id: EVB-P18090564
+    basicAuthPassword: 6789cd
+    evse:
+      count: 1
+      connectors: 2
+      
+```
+
+**Sample usage**
+
+`./gradlew run -Parguments="ws://{ocpp_endpoint_url} --configurationFile ./configuration.yml"`
