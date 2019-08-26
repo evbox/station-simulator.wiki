@@ -1,7 +1,3 @@
-* [[Home]]
-
-***
-
 * Capabilities
   * [[Supported OCPP messages]]
   * [[Supported OCPP 2.0 use cases]]
