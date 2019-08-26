@@ -1,1 +1,11 @@
-Supported OCPP messages
+Currently those are the supported OCPP messages:
+- BootNotification
+- Heartbeat
+- Authorize
+- TransactionEvent
+- StatusNotification
+- Reset (only IMMEDIATE reset is supported)
+- GetVariables
+- SetVariables 
+- ChangeAvailability
+- GetBaseReport (FullInventory and ConfigurationInventory only, monitoring is not supported)
