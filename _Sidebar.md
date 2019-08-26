@@ -1,6 +1,5 @@
 * Capabilities
   * [[Supported OCPP messages]]
-  * [[Supported OCPP 2.0 use cases]]
   * [[Auto-reconnect]]
 * Running
   * [[Available command line options]]
