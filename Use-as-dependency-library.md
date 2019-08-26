@@ -1,1 +1,2 @@
-Use as dependency library
+Simulator can be included as a dependency in your project, in order to help facilitate automated testing for CSMS.
+At the moment this use-case has not been verified, please try and share your experience with us.
