@@ -8,13 +8,15 @@ socketConfiguration:
   pingIntervalMs: 1000
 stations:
   - id: EVB-P17390866
-    evConnectionTimeOutSec: 120
     evse:
       count: 1
       connectors: 1
     meterValuesConfiguration:
       sendMeterValuesIntervalSec: 10
       consumptionWattHour: 100
+    componentsConfiguration:
+      tx:
+        evConnectionTimeOutSec: 120
   - id: EVB-P18090564
     evse:
       count: 1
@@ -22,6 +24,9 @@ stations:
     meterValuesConfiguration:
       sendMeterValuesIntervalSec: 20
       consumptionWattHour: 150
+    componentsConfiguration:
+      tx:
+        evConnectionTimeOutSec: 120
       
 ```
 
@@ -37,16 +42,25 @@ You can use secure web-sockets to connect to CSMS. Basic authentication password
 ```YAML
 stations:
   - id: EVB-P17390866
-    basicAuthPassword: 0123ab
     evConnectionTimeOutSec: 120
     evse:
       count: 1
       connectors: 1
+    componentsConfiguration:
+      security:
+        basicAuthPassword: 0123ab
+      tx:
+        evConnectionTimeOutSec: 120
   - id: EVB-P18090564
     basicAuthPassword: 6789cd
     evse:
       count: 1
       connectors: 2
+    componentsConfiguration:
+      security:
+        basicAuthPassword: 6789cd
+      tx:
+        evConnectionTimeOutSec: 60
       
 ```
 
