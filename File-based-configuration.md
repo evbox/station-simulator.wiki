@@ -8,6 +8,7 @@ socketConfiguration:
   pingIntervalMs: 1000
 stations:
   - id: EVB-P17390866
+    evConnectionTimeOutSec: 120
     evse:
       count: 1
       connectors: 1
@@ -37,6 +38,7 @@ You can use secure web-sockets to connect to CSMS. Basic authentication password
 stations:
   - id: EVB-P17390866
     basicAuthPassword: 0123ab
+    evConnectionTimeOutSec: 120
     evse:
       count: 1
       connectors: 1
