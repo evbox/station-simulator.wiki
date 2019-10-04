@@ -17,6 +17,11 @@ stations:
     componentsConfiguration:
       tx:
         evConnectionTimeOutSec: 120
+        txStartPoint:
+          - Authorized
+          - EVConnected
+        txStopPoint:
+          - Authorized
   - id: EVB-P18090564
     evse:
       count: 1
