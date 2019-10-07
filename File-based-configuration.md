@@ -15,7 +15,7 @@ stations:
       sendMeterValuesIntervalSec: 10
       consumptionWattHour: 100
     componentsConfiguration:
-      tx:
+      txCtrlr:
         evConnectionTimeOutSec: 120
         txStartPoint:
           - Authorized
@@ -30,7 +30,7 @@ stations:
       sendMeterValuesIntervalSec: 20
       consumptionWattHour: 150
     componentsConfiguration:
-      tx:
+      txCtrlr:
         evConnectionTimeOutSec: 120
       
 ```
@@ -54,7 +54,7 @@ stations:
     componentsConfiguration:
       security:
         basicAuthPassword: 0123ab
-      tx:
+      txCtrlr:
         evConnectionTimeOutSec: 120
   - id: EVB-P18090564
     basicAuthPassword: 6789cd
@@ -64,7 +64,7 @@ stations:
     componentsConfiguration:
       security:
         basicAuthPassword: 6789cd
-      tx:
+      txCtrlr:
         evConnectionTimeOutSec: 60
       
 ```
