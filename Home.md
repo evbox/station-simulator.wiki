@@ -42,7 +42,7 @@ You can check the supported scenarios in the table below. <br /><br />
 | Transactions                      | E03 - Start Transaction - IdToken First                                     | Yes       |                                               |
 | Transactions                      | E04 - Transaction started while Charging Station is offline                 |           |                                               |
 | Transactions                      | E05 - Start Transaction - Id not Accepted                                   |           |                                               |
-| Transactions                      | E06 - Stop Transaction options                                              |           |                                               |
+| Transactions                      | E06 - Stop Transaction options                                              | Yes       |                                               |
 | Transactions                      | E07 - Transaction locally stopped by IdToken                                | Yes       |                                               |
 | Transactions                      | E08 - Transaction stopped while Charging Station is offline                 |           |                                               |
 | Transactions                      | E09 - When cable disconnected on EV-side: Stop Transaction                  | Yes       |                                               |
