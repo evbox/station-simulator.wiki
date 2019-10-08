@@ -37,7 +37,7 @@ You can check the supported scenarios in the table below. <br /><br />
 | Authorization                     | C16 - Stop Transaction with a Master Pass                                   |           |                                               |
 | LocalAuthorizationList Management | D01 - Send Local Authorization List                                         |           |                                               |
 | LocalAuthorizationList Management | D02 - Get Local List Version                                                |           |                                               |
-| Transactions                      | E01 - Start Transaction options                                             |           |                                               |
+| Transactions                      | E01 - Start Transaction options                                             | Yes       |                                               |
 | Transactions                      | E02 - Start Transaction - Cable Plugin First                                | Yes       |                                               |
 | Transactions                      | E03 - Start Transaction - IdToken First                                     | Yes       |                                               |
 | Transactions                      | E04 - Transaction started while Charging Station is offline                 |           |                                               |
