@@ -52,7 +52,7 @@ stations:
       count: 1
       connectors: 1
     componentsConfiguration:
-      security:
+      securityCtrlr:
         basicAuthPassword: 0123ab
       txCtrlr:
         evConnectionTimeOutSec: 120
@@ -61,7 +61,7 @@ stations:
       count: 1
       connectors: 2
     componentsConfiguration:
-      security:
+      securityCtrlr:
         basicAuthPassword: 6789cd
       txCtrlr:
         evConnectionTimeOutSec: 60
