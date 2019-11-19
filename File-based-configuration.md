@@ -57,7 +57,6 @@ stations:
       txCtrlr:
         evConnectionTimeOutSec: 120
   - id: EVB-P18090564
-    basicAuthPassword: 6789cd
     evse:
       count: 1
       connectors: 2
