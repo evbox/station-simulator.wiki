@@ -4,8 +4,8 @@ You can check the supported scenarios in the table below. <br /><br />
 | Subject                           | Use Case                                                                    | Supported | Comments                                      |
 | :--------------------------------:| :--------------------------------------------------------------------------:| :--------:| :--------------------------------------------:|
 | Security                          | A01 - Update Charging Station Password for HTTP Basic Authentication        | Yes       |                                               |
-| Security                          | A02 - Update Charging Station Certificate by request of CSMS                |           |                                               |
-| Security                          | A03 - Update Charging Station Certificate initiated by the Charging Station |           |                                               |
+| Security                          | A02 - Update Charging Station Certificate by request of CSMS                | Yes       |                                               |
+| Security                          | A03 - Update Charging Station Certificate initiated by the Charging Station | Yes       |                                               |
 | Security                          | A04 - Security Event Notification                                           |           |                                               |
 | Provisioning                      | B01 - Cold Boot Charging Station                                            | Yes       |                                               |
 | Provisioning                      | B02 - Cold Boot Charging Station - Pending                                  |           |                                               |
