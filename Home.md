@@ -52,7 +52,7 @@ You can check the supported scenarios in the table below. <br /><br />
 | Transactions                      | E13 - Transaction-related message not accepted by CSMS                      |           |                                               |
 | Transactions                      | E14 - Check transaction status                                              |           |                                               |
 | Transactions                      | E15 - End of charging process                                               |           |                                               |
-| RemoteControl                     | F01 - Remote Start Transaction - Cable Plugin First                         |           |                                               |
+| RemoteControl                     | F01 - Remote Start Transaction - Cable Plugin First                         | Yes       |                                               |
 | RemoteControl                     | F02 - Remote Start Transaction - Remote Start First                         | Yes       |                                               |
 | RemoteControl                     | F03 - Remote Stop Transaction                                               | Yes       |                                               |
 | RemoteControl                     | F04 - Remote Stop ISO 15118 Charging from CSMS                              |           |                                               |
