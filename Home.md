@@ -104,11 +104,11 @@ You can check the supported scenarios in the table below. <br /><br />
 | ISO 15118 CertificateManagement   | M05 - Install CA certificate in a Charging Station                          |           |                                               |
 | ISO 15118 CertificateManagement   | M06 - Get Charging Station Certificate status                               |           |                                               |
 | Diagnostics                       | N01 - Retrieve Log Information                                              |           |                                               |
-| Diagnostics                       | N02 - Get Monitoring report                                                 |           |                                               |
+| Diagnostics                       | N02 - Get Monitoring report                                                 |  Yes      |                                               |
 | Diagnostics                       | N03 - Set Monitoring Base                                                   |           |                                               |
-| Diagnostics                       | N04 - Set Variable Monitoring                                               |           |                                               |
+| Diagnostics                       | N04 - Set Variable Monitoring                                               |  Yes      |                                               |
 | Diagnostics                       | N05 - Set Monitoring Level                                                  |           |                                               |
-| Diagnostics                       | N06 - Clear / Remove Monitoring                                             |           |                                               |
+| Diagnostics                       | N06 - Clear / Remove Monitoring                                             |  Yes      |                                               |
 | Diagnostics                       | N07 - Alert Event                                                           |           |                                               |
 | Diagnostics                       | N08 - Periodic Event                                                        |           |                                               |
 | Diagnostics                       | N09 - Get Customer Information                                              |           |                                               |
