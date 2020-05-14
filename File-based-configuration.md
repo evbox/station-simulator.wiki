@@ -11,6 +11,7 @@ stations:
     evse:
       count: 1
       connectors: 1
+      status: Reserved
     meterValuesConfiguration:
       sendMeterValuesIntervalSec: 10
       consumptionWattHour: 100
